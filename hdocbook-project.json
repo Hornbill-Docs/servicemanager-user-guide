@@ -55,6 +55,24 @@
       "location": "/servicemanager-fundamentals/knowledge-management/overview",
       "code": 301,
       "skip_location_validation": true
+    },
+    {
+      "url": "/servicemanager-user-guide/knowledge/overview/structure",
+      "location": "/servicemanager-fundamentals/knowledge-management/building-a-knowledge-repository",
+      "code": 301,
+      "skip_location_validation": true
+    },
+    {
+      "url": "/servicemanager-user-guide/knowledge/overview/searching-knowledge",
+      "location": "/servicemanager-fundamentals/knowledge-management/putting-knowledge-to-work",
+      "code": 301,
+      "skip_location_validation": true
+    },
+    {
+      "url": "/servicemanager-user-guide/knowledge/overview/knowledge-management",
+      "location": "/servicemanager-fundamentals/knowledge-management/overview",
+      "code": 301,
+      "skip_location_validation": true
     }
   ]
 }
