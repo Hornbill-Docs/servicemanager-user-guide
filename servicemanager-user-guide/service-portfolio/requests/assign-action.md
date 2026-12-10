@@ -1,32 +1,37 @@
 # Assign
-The Assign Action allows a request to be assigned to a team or individual.
+
+Use the Assign action to assign a request to a team or an individual.
 
 ## Available Teams
-When viewing the teams to which you can assign the request, the drop-down will only display the teams that support the Service which the request has been logged. Read more about Supporting teams here.
 
-## Analysts Presence and Availability
-When deciding which analyst to assign the request to, you can view both the analyst's presence and their availability.
+The drop-down list displays only the teams that support the service for which the request was logged. See [Supporting teams](/servicemanager-user-guide/service-portfolio/services/overview#supporting-teams).
+
+## Presence and Availability
+
+When deciding which analyst to assign the request to, you can view the analyst's presence and availability.
 
 ### Presence
-These settings indicate if the analyst is online, online via the mobile app or offline. The following describes each of the visual prompts.
 
-* **Online** (Green Circle)<br>The analyst is logged into the user app and has been active for the last 15 minutes.
-* **Inactive** (Golden Circle)<br>The analyst is logged in but has not been active in the last 15 minutes
-* **Offline** (Hollow Circle)<br>The analyst is not logged into the user or mobile app.
-* **Mobile Image**<br>The analyst is logged into the mobile app.
+Presence indicators show whether an analyst is online, inactive, offline, or using the mobile app.
+
+* **Online** (Green Circle): The analyst is logged into the user app and has been active within the last 15 minutes.
+* **Inactive** (Golden Circle): The analyst is logged in but has not been active in the last 15 minutes.
+* **Offline** (Hollow Circle): The analyst is not logged into the user or mobile app.
+* **Mobile Image**: The analyst is logged into the mobile app.
 
 ### Availability
-The analysts can set their status from their profile and account settings, an availability setting is always required and can be set as Available or other options including, In A Meeting, Do Not Disturb, or On Holiday as examples.
 
-If the analyst's availability is set to anything other than Available the current availability status will be displayed against the analyst in the drop-down list.
-If a supporting message has been provided by the analyst to support their availability status, this can be viewed by hovering over the analyst's name in the list.
+Analysts can set their availability status in their profile and account settings. An availability status is required. Options include **Available**, **In A Meeting**, **Do Not Disturb**, and **On Holiday**.
+
+If an analyst's status is anything other than **Available**, it appears next to the analyst's name in the drop-down list. If the analyst adds an availability message, hover over their name to read it.
 
 ## Visibility
-Decide if the assign action post on the timeline of the request will be customer facing or private to the team working on the request.
+
+Choose whether the assignment post in the request timeline is customer-facing or visible only to the team working on the request.
 
 ## Take Ownership
-On the request's Information box, a button is made available that allows a user to quickly Take Ownership of the request without using the Assign action. This button is only visible when
+
+Use the **Take Ownership** button in the request's Information box to take ownership directly. Both of the following conditions must be met for the button to appear.
 
 * The user is a member of the currently assigned team.
 * The user has [assignment enabled](/servicemanager-config/administration/service-desk#enable-assignment) for the currently assigned team.
-* The request is not currently assigned to an owner.
